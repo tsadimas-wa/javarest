@@ -15,7 +15,7 @@
     
         <init-param>
             <param-name>jersey.config.server.provider.packages</param-name>
-            <param-value>gr.uniwa.ice.hrproject.rest</param-value> 
+            <param-value>gr.uniwa.ice.jobsrest.rest</param-value> 
         </init-param>
     
         <init-param>
