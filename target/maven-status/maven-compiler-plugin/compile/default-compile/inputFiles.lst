@@ -1,0 +1,7 @@
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/entity/Job.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/db/DatabaseConnection.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/resources/JakartaEE10Resource.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/rest/JobResource.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/JakartaRestConfiguration.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/gr/uniwa/ice/jobsrest/db/JobDAO.java
+/home/rg/NetBeansProjects/jobsrest/src/main/java/servlets/TestDbServlet.java
