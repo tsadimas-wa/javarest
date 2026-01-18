@@ -4,4 +4,5 @@ gr/uniwa/ice/jobsrest/entity/Job.class
 servlets/TestDbServlet.class
 gr/uniwa/ice/jobsrest/db/JobDAO.class
 gr/uniwa/ice/jobsrest/resources/JakartaEE10Resource.class
+gr/uniwa/ice/jobsrest/soap/JobService.class
 gr/uniwa/ice/jobsrest/rest/JobResource.class

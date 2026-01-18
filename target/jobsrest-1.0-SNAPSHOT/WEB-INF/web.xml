@@ -30,4 +30,21 @@
         <servlet-name>Jersey Web API</servlet-name>
         <url-pattern>/api/*</url-pattern>
     </servlet-mapping>
+    
+    
+    <servlet>
+        <servlet-name>JobSoapService</servlet-name>
+        <servlet-class>com.sun.xml.ws.transport.http.servlet.WSServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>JobSoapService</servlet-name>
+        <url-pattern>/JobService</url-pattern>
+    </servlet-mapping>
+
+    <listener>
+        <listener-class>com.sun.xml.ws.transport.http.servlet.WSServletContextListener</listener-class>
+    </listener>
+
 </web-app>
