@@ -7,9 +7,11 @@ package gr.uniwa.ice.jobsrest.rest;
 import gr.uniwa.ice.jobsrest.db.JobDAO;
 import gr.uniwa.ice.jobsrest.entity.Job;
 import jakarta.ws.rs.Consumes;
+import jakarta.ws.rs.DELETE;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
+import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
@@ -46,5 +48,16 @@ public class JobResource {
             return Response.status(Response.Status.CREATED).entity(job).build();
         }
         return Response.status(Response.Status.BAD_REQUEST).entity("Could not create job").build();
+    }
+    
+    @DELETE
+    @Produces(MediaType.APPLICATION_JSON)
+    @Path("/{job_id}")
+    public Response removeJob(@PathParam("job_id") String job_id) {
+        boolean success = jobDAO.removeJob(job_id);
+        if (success) {
+            return Response.status(Response.Status.ACCEPTED).entity("Job deleted").build();
+        }
+        return Response.status(Response.Status.BAD_REQUEST).entity("Could not delete job").build();
     }
 }

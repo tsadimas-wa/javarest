@@ -49,4 +49,15 @@ public class JobDAO {
             return false;
         }
     }
+    
+    public boolean removeJob(String job_id) {
+        String sql = "DELETE FROM jobs where job_id=?";
+        try (Connection conn = DatabaseConnection.getConnection(); PreparedStatement ps = conn.prepareStatement(sql)) {
+            ps.setString(1, job_id);
+            return ps.executeUpdate() > 0;
+        } catch (Exception e) {
+            System.err.println(e);
+            return false;
+        }
+    }
 }

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Context path="/jobsrest">
 <Environment name="DB_URL" 
-             value="jdbc:mysql://localhost:3306/hr_db?allowPublicKeyRetrieval=true&amp;useSSL=false" 
+             value="jdbc:mysql://localhost:3306/netprogdb?allowPublicKeyRetrieval=true&amp;useSSL=false" 
              type="java.lang.String" override="false"/>
 
-<Environment name="DB_USER" value="root" type="java.lang.String" override="false"/>
-<Environment name="DB_PASSWORD" value="1234" type="java.lang.String" override="false"/>
+<Environment name="DB_USER" value="netproguser" type="java.lang.String" override="false"/>
+<Environment name="DB_PASSWORD" value="pass123" type="java.lang.String" override="false"/>
 </Context>
